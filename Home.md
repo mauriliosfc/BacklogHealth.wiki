@@ -17,12 +17,12 @@ Dashboard para monitoramento de saúde de backlogs no **Azure DevOps**, distribu
 
 ## Download rápido
 
-**Versão atual: v1.1.1**
+**Versão atual: v1.1.2**
 
 | | Link | Indicado para |
 |---|---|---|
-| **Instalador** | [Backlog Health Setup 1.1.1.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.1.1/Backlog.Health.Setup.1.1.1.exe) | Uso diário — cria atalho no Desktop |
-| **Portátil** | [Backlog Health 1.1.1.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.1.1/Backlog.Health.1.1.1.exe) | Sem instalar — execute direto |
+| **Instalador** | [Backlog Health Setup 1.1.2.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.1.2/Backlog.Health.Setup.1.1.2.exe) | Uso diário — cria atalho no Desktop |
+| **Portátil** | [Backlog Health 1.1.2.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.1.2/Backlog.Health.1.1.2.exe) | Sem instalar — execute direto |
 
 Todas as versões: [Releases](https://github.com/mauriliosfc/BacklogHealth/releases)
 

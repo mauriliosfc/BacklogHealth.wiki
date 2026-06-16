@@ -63,4 +63,15 @@ Necessário para o **Review Mensal** incluir dados de incidentes e PRBs.
 | Usuário | `usuario.api` |
 | Senha | `********` |
 
-Por projeto, configure o **Assignment Group** para filtrar apenas os incidentes do time.
+### Assignment Groups (modo SN-only)
+
+Quando o app opera sem projetos Azure configurados, a aba **Service Now** em Configurações exibe um campo de seleção múltipla de grupos:
+
+- Os grupos são carregados automaticamente da sua instância SN ao abrir a aba
+- Digite para filtrar e selecione os grupos desejados — aparecem como chips
+- Clique no `×` do chip para remover um grupo
+- A lista é salva automaticamente a cada alteração
+
+### Assignment Group por projeto
+
+Quando há projetos Azure configurados, acesse **Configurações → Service Now → aba do projeto** para definir o Assignment Group que filtra os incidentes daquele time no Review Mensal.
