@@ -55,13 +55,16 @@ Assistente integrado que analisa os projetos e responde perguntas em linguagem n
 
 ## Service Now (opcional)
 
-Necessário para o **Review Mensal** incluir dados de incidentes e PRBs.
+Necessário para o **Review Mensal** incluir dados de incidentes, PRBs e requests, e para o dashboard do Service Now.
 
-| Campo | Exemplo |
-|-------|---------|
-| Instância | `empresa.service-now.com` |
-| Usuário | `usuario.api` |
-| Senha | `********` |
+Há duas formas de conectar:
+
+| Modo | Quando usar | Campos |
+|------|-------------|--------|
+| **Login corporativo (SSO/MFA)** | A empresa entra no Service Now pela conta corporativa (Microsoft) | Instância e seu ID do Service Now. Veja [Service Now (SSO)](Service-Now-SSO) |
+| **Usuário e senha (API)** | Há um usuário de integração criado pelo administrador | Instância (`empresa.service-now.com`), usuário (`usuario.api`), senha |
+
+No login corporativo não há nada para instalar: o app abre uma janela do Microsoft Edge quando é preciso e mantém a sessão salva.
 
 ### Assignment Groups (modo SN-only)
 

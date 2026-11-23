@@ -2,14 +2,14 @@
 
 ## Opção 1 — Instalador (recomendado)
 
-1. Baixe o **[Backlog Health Setup 1.1.1.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.1.1/Backlog.Health.Setup.1.1.1.exe)**
+1. Baixe o **Backlog Health Setup x.y.z.exe** da [última versão](https://github.com/mauriliosfc/BacklogHealth/releases/latest)
 2. Execute o instalador e siga as etapas
 3. O app será instalado e um atalho criado no Desktop e no Menu Iniciar
 4. Abra o **Backlog Health** pelo atalho
 
 ## Opção 2 — Versão portátil
 
-1. Baixe o **[Backlog Health 1.1.1.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.1.1/Backlog.Health.1.1.1.exe)**
+1. Baixe o **Backlog Health x.y.z.exe** da [última versão](https://github.com/mauriliosfc/BacklogHealth/releases/latest)
 2. Execute diretamente — sem instalação necessária
 3. Ideal para usar em pen drive ou sem permissão de administrador
 
@@ -27,6 +27,8 @@ Na primeira abertura o app exibe a tela de configuração:
 
 O dashboard abre automaticamente após salvar.
 
+Para usar o Service Now, veja [Configuração › Service Now](Configuracao#service-now-opcional). No login corporativo (SSO) não há componentes para instalar.
+
 > Para gerar um PAT: Azure DevOps → User Settings → Personal Access Tokens → New Token
 > Permissão mínima: `Work Items (Read)`
 
@@ -36,4 +38,6 @@ O dashboard abre automaticamente após salvar.
 
 Se instalou com o instalador: **Configurações do Windows → Aplicativos → Backlog Health → Desinstalar**
 
-Se usou a versão portátil: basta excluir o `.exe`. As configurações ficam em `%APPDATA%\Backlog Health\`.
+Se usou a versão portátil: basta excluir o `.exe`.
+
+Nos dois casos as configurações e a sessão do Service Now ficam em `%APPDATA%\backlog-health\`. Apague essa pasta para remover tudo.

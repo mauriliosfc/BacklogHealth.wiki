@@ -12,6 +12,8 @@ O Backlog Health verifica automaticamente se há uma nova versão disponível ao
 4. Quando concluído, clique em **"Instalar"** — o instalador abre e o app fecha automaticamente
 5. Conclua a instalação normalmente
 
+A atualização mantém as configurações e a sessão do Service Now: não é preciso entrar de novo.
+
 ---
 
 ## Atualização manual

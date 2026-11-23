@@ -11,18 +11,20 @@ Dashboard para monitoramento de saúde de backlogs no **Azure DevOps**, distribu
 | [Instalação](Instalacao) | Como baixar e instalar o app |
 | [Configuração](Configuracao) | PAT, organização, projetos e integrações opcionais |
 | [Atualização](Atualizacao) | Como funciona o sistema de atualização no app |
+| [Service Now (SSO)](Service-Now-SSO) | Login corporativo (SSO/MFA) no Service Now |
 | [FAQ](FAQ) | Perguntas frequentes e solução de problemas |
+| [Suporte](Suporte) | Diagnóstico, logs e erros conhecidos (para quem atende usuários) |
 
 ---
 
 ## Download rápido
 
-**Versão atual: v1.1.2**
+**Versão atual: v1.4.0**
 
 | | Link | Indicado para |
 |---|---|---|
-| **Instalador** | [Backlog Health Setup 1.1.2.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.1.2/Backlog.Health.Setup.1.1.2.exe) | Uso diário — cria atalho no Desktop |
-| **Portátil** | [Backlog Health 1.1.2.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.1.2/Backlog.Health.1.1.2.exe) | Sem instalar — execute direto |
+| **Instalador** | [Backlog Health Setup 1.4.0.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.4.0/Backlog.Health.Setup.1.4.0.exe) | Uso diário — cria atalho no Desktop |
+| **Portátil** | [Backlog Health 1.4.0.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.4.0/Backlog.Health.1.4.0.exe) | Sem instalar — execute direto |
 
 Todas as versões: [Releases](https://github.com/mauriliosfc/BacklogHealth/releases)
 
@@ -33,3 +35,4 @@ Todas as versões: [Releases](https://github.com/mauriliosfc/BacklogHealth/relea
 - Windows 10 ou superior
 - Conta no **Azure DevOps** com acesso aos projetos desejados
 - **Personal Access Token (PAT)** com permissão `Work Items (Read)`
+- Para o Service Now com login corporativo: **Microsoft Edge** (já vem no Windows)

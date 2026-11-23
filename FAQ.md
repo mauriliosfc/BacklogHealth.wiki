@@ -11,7 +11,7 @@ Verifique se o Windows está na versão 10 ou superior. Se o problema persistir,
 O app não possui assinatura de código. Clique em **"Mais informações" → "Executar assim mesmo"** para prosseguir.
 
 **Onde as configurações são salvas?**
-Em `%APPDATA%\Backlog Health\config.json`. O arquivo não contém dados de projetos, apenas credenciais de acesso.
+Em `%APPDATA%\backlog-health\config.json`. O arquivo não contém dados de projetos, apenas configurações e credenciais de acesso. Não compartilhe esse arquivo.
 
 ---
 
@@ -38,6 +38,28 @@ Apenas projetos com sprints configurados e datas definidas aparecem na timeline.
 
 **O Copilot não responde.**
 Verifique as credenciais de IA nas configurações. Teste a conexão pelo botão "Testar" antes de usar o chat.
+
+---
+
+## Service Now (login corporativo)
+
+**A janela de login não abre.**
+Confira se o Microsoft Edge está instalado (o painel avisa se não estiver). Às vezes o login sai sem janela, quando a conta já está conectada ao Windows; nesse caso o painel mostra "Conectado".
+
+**Aparece "Aguarde alguns segundos antes de tentar de novo".**
+É uma proteção contra logins seguidos, que o Service Now pode bloquear. Espere cerca de 1 minuto e clique em **Entrar** de novo.
+
+**Fechei a janela sem querer.**
+Clique em **Tentar de novo** no painel ou no aviso do dashboard.
+
+**O login pede MFA toda vez.**
+Depende da política da empresa. Marcar "Manter conectado" na tela da Microsoft costuma reduzir os pedidos.
+
+**Os gráficos do Service Now aparecem zerados ou vazios.**
+Atualize a página. Se continuar, em **Configurações → Service Now** clique em **Sair / trocar conta** e entre de novo. Persistindo, veja [Suporte](Suporte).
+
+**Ainda aparece "Instalar componentes".**
+Você está numa versão anterior à v1.4.0. Atualize o app: na versão nova não há nada para instalar.
 
 ---
 
