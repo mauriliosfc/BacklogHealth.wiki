@@ -19,12 +19,14 @@ Dashboard para monitoramento de saúde de backlogs no **Azure DevOps**, distribu
 
 ## Download rápido
 
-**Versão atual: v1.5.0**
+**Versão atual: v1.5.1**
 
 | | Link | Indicado para |
 |---|---|---|
-| **Instalador** | [Backlog Health Setup 1.5.0.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.5.0/Backlog.Health.Setup.1.5.0.exe) | Uso diário — cria atalho no Desktop |
-| **Portátil** | [Backlog Health 1.5.0.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.5.0/Backlog.Health.1.5.0.exe) | Sem instalar — execute direto |
+| **Instalador** | [Backlog Health Setup 1.5.1.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.5.1/Backlog.Health.Setup.1.5.1.exe) | Uso diário — cria atalho no Desktop |
+| **Portátil** | [Backlog Health 1.5.1.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.5.1/Backlog.Health.1.5.1.exe) | Sem instalar — execute direto |
+
+**Novidades da v1.5.1:** configurações do Azure DevOps numa tela só, com organizações à esquerda e conexão e projetos da organização selecionada à direita.
 
 **Novidades da v1.5.0:** projetos com qualquer tipo de item (Issue, Product Backlog Item, Requirement ou tipos customizados) e várias organizações do Azure DevOps no mesmo dashboard. Veja [Configuração](Configuracao).
 

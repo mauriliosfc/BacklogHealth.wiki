@@ -33,10 +33,16 @@ O PAT daquela organização venceu ou foi revogado. Clique em **Atualizar token*
 O nome ou a URL da organização está errado, ou o projeto foi renomeado ou excluído no Azure DevOps. Confira em Configurações.
 
 **Meu projeto não usa User Story (usa Issue, Product Backlog Item ou um tipo próprio).**
-Em **Configurações → Projetos**, escolha o tipo em **Tipo de item principal**. Veja [Configuração › Tipo de item principal](Configuracao#tipo-de-item-principal).
+Em **Configurações → Azure DevOps**, clique na organização e, no projeto marcado, escolha o tipo em **Tipo de item principal**. Veja [Configuração › Tipo de item principal](Configuracao#tipo-de-item-principal).
 
 **Como acompanho projetos de duas organizações?**
-Em **Configurações → Azure DevOps**, clique em **+ Adicionar organização**. Veja [Configuração › Várias organizações](Configuracao#várias-organizações).
+Em **Configurações → Azure DevOps**, clique em **Adicionar organização** e siga os 3 passos. Veja [Configuração › Várias organizações](Configuracao#várias-organizações).
+
+**Onde foi parar a aba "Projetos"?**
+Desde a v1.5.1 os projetos ficam dentro da aba **Azure DevOps**, no painel de cada organização, junto com a conexão.
+
+**Não acho um projeto que quero adicionar.**
+Com **Só selecionados** ligado, a lista mostra só os monitorados. Use a busca, que procura em todos, ou desligue o filtro.
 
 **Ao editar uma organização, o campo PAT aparece vazio.**
 É proposital: o token salvo não volta para a tela. Deixe em branco para manter o atual.

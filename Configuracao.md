@@ -6,6 +6,14 @@ Acesse as configurações pelo botão de engrenagem no cabeçalho do dashboard.
 
 ## Azure DevOps
 
+Desde a v1.5.1, a aba **Azure DevOps** reúne tudo numa tela só:
+
+- **À esquerda, a lista de organizações.** Cada cartão mostra o nome, a quantidade de projetos e o status: **conectada**, **token expirou** ou **não verificada**. Clique num cartão para abrir a organização.
+- **À direita, a organização selecionada**, com a conexão e os projetos dela.
+- **No rodapé, um único botão "Salvar <organização>"**, que grava a conexão e os projetos juntos. Enquanto há mudanças, aparece "N alterações não salvas" e o botão **Descartar**, que volta tudo ao que estava salvo.
+
+A conexão fica recolhida quando está tudo certo ("Conexão ok · N projetos disponíveis · token salvo"). Clique em **Editar conexão** para mudar a URL, o nome de exibição ou o token. Se o token falhar, ela abre sozinha.
+
 | Campo | Descrição | Exemplo |
 |-------|-----------|---------|
 | **Organização** | Nome da org ou URL completa | `minha-empresa` · `https://empresa.visualstudio.com/` |
@@ -18,11 +26,15 @@ Por segurança o PAT salvo não volta para a tela. Ao editar uma organização j
 
 Desde a v1.5.0 é possível monitorar projetos de mais de uma organização (por exemplo, dois clientes, ou um cliente com dois Azure DevOps).
 
-Em **Configurações → Azure DevOps**, a lista **Organizações conectadas** mostra cada organização com a quantidade de projetos:
+Em **Configurações → Azure DevOps**:
 
-- **+ Adicionar organização:** preencha a URL, o nome de exibição e o PAT e clique em **Testar acesso e salvar organização**. O app confere o token e abre a aba **Projetos** dessa organização para você escolher o que monitorar.
-- **Editar:** carrega a organização no formulário e mostra os projetos dela na aba Projetos. Salvar altera só os projetos daquela organização.
-- **Remover:** pede confirmação e tira a organização e os projetos dela do dashboard. As outras não são afetadas.
+- **Adicionar organização** (abaixo da lista) abre um passo a passo no painel da direita:
+  1. **Conexão:** preencha a URL, o nome de exibição e o PAT e clique em **Testar acesso e carregar projetos**.
+  2. **Projetos:** a lista é liberada quando o token passa; marque os que quer monitorar.
+  3. **Salvar organização:** grava a organização já com os projetos escolhidos.
+- **Clicar numa organização** abre a conexão e os projetos dela. Salvar altera só aquela organização; as outras não são tocadas.
+- **Remover** (no topo do painel) pede confirmação e tira a organização e os projetos dela do dashboard.
+- **Desconectar Azure DevOps** (no fim da lista de organizações) apaga todas as organizações e projetos deste computador.
 
 No dashboard, cada card mostra um selo com o nome da organização. Se dois projetos tiverem o mesmo nome em organizações diferentes, o segundo aparece com o nome da organização na frente (ex.: `Cliente B / Alpha`).
 
@@ -47,7 +59,13 @@ Cada organização tem o seu PAT. Se o token de uma delas expirar, só os cards 
 
 ## Projetos
 
-Após salvar as credenciais, selecione os projetos a monitorar. Para cada projeto é possível configurar:
+Os projetos ficam no painel da organização, na seção **Projetos monitorados**:
+
+- O contador mostra quantos estão selecionados ("5 de 249").
+- **Só selecionados** (ligado por padrão) mostra apenas os monitorados. Desligue para ver todos.
+- A **busca** procura em todos os projetos e times da organização, mesmo com o filtro ligado, para você achar e marcar um novo.
+
+Para cada projeto marcado é possível configurar:
 
 - **Tipo de item principal**: o tipo de work item usado nos indicadores de saúde (veja abaixo)
 - **Time**: filtrar por um time específico dentro do projeto (opcional)
