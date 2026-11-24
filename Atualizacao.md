@@ -14,6 +14,8 @@ O Backlog Health verifica automaticamente se há uma nova versão disponível ao
 
 A atualização mantém as configurações e a sessão do Service Now: não é preciso entrar de novo.
 
+Ao atualizar para a v1.5.0, a configuração atual vira automaticamente a primeira organização da lista, sem mudar nomes de projetos, apelidos ou filtros salvos.
+
 ---
 
 ## Atualização manual

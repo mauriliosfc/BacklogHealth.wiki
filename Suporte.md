@@ -70,8 +70,15 @@ Tudo fica em `%APPDATA%\backlog-health\` (cole no Explorer).
 | Sintoma | Solução |
 |---|---|
 | "Unauthorized" | PAT expirado ou sem `Work Items (Read)`: gerar outro |
+| Aviso "token expirou ou é inválido" no dashboard | PAT da organização indicada vencido ou revogado: gerar outro e atualizar em Configurações → Editar a organização |
+| "HTTP 404: organização ou projeto não encontrado" | Organização com nome/URL errado, ou projeto renomeado/excluído |
 | Nenhum projeto | PAT sem `Project and Team (Read)` ou organização errada |
 | Sem dados de sprint | Projeto sem iterações ou time sem sprint ativo |
+| Números zerados num projeto que não usa User Story | Tipo de item principal errado: ajustar em Configurações → Projetos |
+| "Sem estimativa" mostra "—" | O tipo escolhido não tem campo de estimativa: comportamento esperado |
+| Projeto aparece como `Organização / Nome` | Nome repetido em duas organizações: comportamento esperado |
+
+Com várias organizações, o `config.json` guarda uma lista `organizations` (cada uma com o seu PAT) e cada projeto aponta para a sua com `orgId`. Configs anteriores à v1.5.0 são migradas automaticamente na abertura.
 
 ---
 

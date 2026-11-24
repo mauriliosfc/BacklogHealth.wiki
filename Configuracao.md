@@ -9,7 +9,24 @@ Acesse as configurações pelo botão de engrenagem no cabeçalho do dashboard.
 | Campo | Descrição | Exemplo |
 |-------|-----------|---------|
 | **Organização** | Nome da org ou URL completa | `minha-empresa` · `https://empresa.visualstudio.com/` |
+| **Nome de exibição** | Opcional. Aparece nos cards quando há mais de uma organização | `Cliente A` |
 | **PAT** | Personal Access Token | `xxxxxxxxxxxxxxxxxxxx` |
+
+Por segurança o PAT salvo não volta para a tela. Ao editar uma organização já conectada, deixe o campo em branco para manter o token atual, ou cole um novo para trocar.
+
+### Várias organizações
+
+Desde a v1.5.0 é possível monitorar projetos de mais de uma organização (por exemplo, dois clientes, ou um cliente com dois Azure DevOps).
+
+Em **Configurações → Azure DevOps**, a lista **Organizações conectadas** mostra cada organização com a quantidade de projetos:
+
+- **+ Adicionar organização:** preencha a URL, o nome de exibição e o PAT e clique em **Testar acesso e salvar organização**. O app confere o token e abre a aba **Projetos** dessa organização para você escolher o que monitorar.
+- **Editar:** carrega a organização no formulário e mostra os projetos dela na aba Projetos. Salvar altera só os projetos daquela organização.
+- **Remover:** pede confirmação e tira a organização e os projetos dela do dashboard. As outras não são afetadas.
+
+No dashboard, cada card mostra um selo com o nome da organização. Se dois projetos tiverem o mesmo nome em organizações diferentes, o segundo aparece com o nome da organização na frente (ex.: `Cliente B / Alpha`).
+
+Cada organização tem o seu PAT. Se o token de uma delas expirar, só os cards dela mostram o aviso, e o aviso no topo do dashboard indica qual organização precisa de um token novo.
 
 ### Como gerar o PAT
 
@@ -32,9 +49,27 @@ Acesse as configurações pelo botão de engrenagem no cabeçalho do dashboard.
 
 Após salvar as credenciais, selecione os projetos a monitorar. Para cada projeto é possível configurar:
 
-- **Modo**: User Story (Story Points) ou Task (Horas)
+- **Tipo de item principal**: o tipo de work item usado nos indicadores de saúde (veja abaixo)
 - **Time**: filtrar por um time específico dentro do projeto (opcional)
 - **Alias**: renomear o nome exibido no dashboard sem alterar a configuração
+
+### Tipo de item principal
+
+A lista mostra os tipos do próprio projeto no Azure DevOps:
+
+- **Sugeridos:** o tipo recomendado pelo processo do projeto (User Story no Agile, Product Backlog Item no Scrum, Requirement no CMMI, Issue no Basic) e Task.
+- **Outros tipos:** demais tipos do projeto, inclusive os customizados. Bugs, casos de teste e tipos ocultos não aparecem.
+
+Ao salvar um tipo diferente de User Story ou Task, o app descobre no Azure DevOps:
+
+- **o campo de estimativa** do tipo (Story Points, Effort, Size ou horas). Se o tipo não tiver campo de estimativa, o indicador "Sem estimativa" mostra "—" e não afeta a saúde do projeto;
+- **os estados** do tipo, agrupados em novo, em andamento e concluído. Assim, um processo com estados como "To Do / Doing / Done" é contado corretamente.
+
+Bugs continuam sendo contados à parte, qualquer que seja o tipo escolhido.
+
+Projetos configurados antes da v1.5.0 como User Story ou Task continuam funcionando como antes, com os mesmos números.
+
+Trocar o tipo de um projeto volta ao padrão as configurações que dependem dos estados: indicadores, estados do burndown e estados de entrega do Review Mensal. As demais configurações do projeto são mantidas.
 
 ---
 

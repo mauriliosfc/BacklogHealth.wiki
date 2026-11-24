@@ -22,10 +22,10 @@ Na primeira abertura o app exibe a tela de configuração:
 1. Informe a **Organização** do Azure DevOps (nome ou URL completa)
 2. Informe o **PAT** (Personal Access Token)
 3. Clique em **"Testar conexão e carregar projetos"**
-4. Selecione os projetos que deseja monitorar
+4. Selecione os projetos que deseja monitorar e, para cada um, o **tipo de item principal** (o recomendado já vem selecionado)
 5. Clique em **"Salvar"**
 
-O dashboard abre automaticamente após salvar.
+O dashboard abre automaticamente após salvar. Para acompanhar projetos de outra organização do Azure DevOps, adicione-a depois em **Configurações → Azure DevOps → + Adicionar organização**.
 
 Para usar o Service Now, veja [Configuração › Service Now](Configuracao#service-now-opcional). No login corporativo (SSO) não há componentes para instalar.
 

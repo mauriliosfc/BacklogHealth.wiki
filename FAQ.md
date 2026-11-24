@@ -26,12 +26,30 @@ Confirme que o PAT tem permissão `Project and Team (Read)`. Se usar URL do Visu
 **O dashboard não mostra dados de sprint.**
 O projeto pode não ter iterações configuradas no Azure DevOps, ou o time selecionado não possui sprints ativos.
 
+**Aparece "Seu token do Azure DevOps expirou ou é inválido".**
+O PAT daquela organização venceu ou foi revogado. Clique em **Atualizar token**, gere um novo PAT no Azure DevOps e cole no campo PAT da organização. Com várias organizações, o aviso indica qual delas precisa de token novo.
+
+**Aparece "HTTP 404: organização ou projeto não encontrado".**
+O nome ou a URL da organização está errado, ou o projeto foi renomeado ou excluído no Azure DevOps. Confira em Configurações.
+
+**Meu projeto não usa User Story (usa Issue, Product Backlog Item ou um tipo próprio).**
+Em **Configurações → Projetos**, escolha o tipo em **Tipo de item principal**. Veja [Configuração › Tipo de item principal](Configuracao#tipo-de-item-principal).
+
+**Como acompanho projetos de duas organizações?**
+Em **Configurações → Azure DevOps**, clique em **+ Adicionar organização**. Veja [Configuração › Várias organizações](Configuracao#várias-organizações).
+
+**Ao editar uma organização, o campo PAT aparece vazio.**
+É proposital: o token salvo não volta para a tela. Deixe em branco para manter o atual.
+
 ---
 
 ## Dashboard
 
 **Os indicadores de saúde estão sempre como "Crítico".**
-Os indicadores são calculados apenas sobre **User Stories abertas**. Verifique se o projeto tem User Stories com Story Points e responsáveis atribuídos.
+Os indicadores são calculados apenas sobre os **itens principais abertos** (o tipo escolhido no projeto, por padrão User Story). Verifique se esses itens têm estimativa e responsável. Se o tipo escolhido não for o que o time usa, ajuste em Configurações.
+
+**O indicador "Sem estimativa" mostra "—".**
+O tipo de item escolhido não tem campo de estimativa no Azure DevOps. Nesse caso o indicador não se aplica e não afeta a saúde do projeto.
 
 **O Delivery Plan não mostra todos os projetos.**
 Apenas projetos com sprints configurados e datas definidas aparecem na timeline.
