@@ -119,15 +119,38 @@ Há duas formas de conectar:
 
 No login corporativo não há nada para instalar: o app abre uma janela do Microsoft Edge quando é preciso e mantém a sessão salva.
 
-### Assignment Groups (modo SN-only)
+A aba **Service Now** mostra as instâncias numa lista à esquerda. Ao clicar numa delas, à direita aparecem:
+- nome de exibição, instância e forma de login;
+- os **Assignment Groups** da instância;
+- os **projetos do Azure DevOps** que usam essa instância, com o grupo de cada um.
 
-Quando o app opera sem projetos Azure configurados, a aba **Service Now** em Configurações exibe um campo de seleção múltipla de grupos:
+Os botões **Salvar <instância>** e **Descartar** ficam no rodapé.
 
-- Os grupos são carregados automaticamente da sua instância SN ao abrir a aba
+### Vários Service Now
+
+Desde a v1.6.0 é possível conectar mais de um Service Now, por exemplo quando cada cliente tem a sua instância.
+
+- **Adicionar:** clique em **Adicionar Service Now**, preencha a instância e a forma de login e salve. A nova instância entra na lista sem substituir as outras.
+- **Instância principal:** é a primeira da lista. Projetos sem Service Now escolhido usam a principal. Quem usava um Service Now só antes da v1.6.0 não precisa fazer nada: ele vira a principal.
+- **Login:** cada instância tem o seu modo (usuário e senha, ou login corporativo) e, no login corporativo, a sua própria sessão. Sair de uma não desconecta as outras.
+- **Remover:** clique em **Remover** no painel da instância. Os projetos que a usavam voltam para a principal, sem grupo. Se a principal for removida, a próxima da lista assume.
+
+### Assignment Groups
+
+Cada instância tem a sua lista de grupos. Os grupos de todas as instâncias aparecem como cards no dashboard do Service Now (o card mostra o nome da instância quando há mais de uma).
+
+- Os grupos são carregados da instância ao abrir o painel dela. No login corporativo, é preciso estar conectado (passo 2 do painel) para a lista carregar
 - Digite para filtrar e selecione os grupos desejados — aparecem como chips
 - Clique no `×` do chip para remover um grupo
 - A lista é salva automaticamente a cada alteração
+- No modo SN-only (sem projetos Azure), os grupos são obrigatórios
 
-### Assignment Group por projeto
+### Projetos e grupo de cada projeto
 
-Quando há projetos Azure configurados, acesse **Configurações → Service Now → aba do projeto** para definir o Assignment Group que filtra os incidentes daquele time no Review Mensal.
+No painel de cada instância, o quadro **Projetos do Azure DevOps** lista os projetos que usam aquele Service Now no Review Mensal:
+
+- **Adicionar grupo:** escolhe o Assignment Group que filtra os incidentes, PRBs e requests do projeto.
+- **Usar este Service Now em outro projeto:** traz um projeto que hoje usa outra instância (o grupo antigo é limpo, porque era da outra instância).
+- **`×` ao lado do projeto:** devolve o projeto para a instância principal, sem grupo.
+
+A escolha de grupo por projeto fica só nesta aba (a aba Azure DevOps não tem mais esse campo).

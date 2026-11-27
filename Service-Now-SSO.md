@@ -42,7 +42,9 @@ A partir da **v1.4.0** não há nada para instalar: o app usa o Microsoft Edge d
 
 ## Sair ou trocar de conta
 
-No painel, clique em **Sair / trocar conta**. A sessão salva e o perfil do Edge do app são apagados, e o próximo login começa do zero.
+No painel da instância, clique em **Sair / trocar conta**. A sessão salva e o perfil do Edge daquela instância são apagados, e o próximo login nela começa do zero.
+
+Com vários Service Now (v1.6.0), cada instância tem a sua sessão: sair de uma não desconecta as outras. Se uma cair, o aviso no dashboard diz qual é, e **Reconectar** reconecta só ela.
 
 ## Problemas
 

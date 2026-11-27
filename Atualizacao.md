@@ -16,6 +16,8 @@ A atualização mantém as configurações e a sessão do Service Now: não é p
 
 Ao atualizar para a v1.5.0, a configuração atual vira automaticamente a primeira organização da lista, sem mudar nomes de projetos, apelidos ou filtros salvos.
 
+Ao atualizar para a v1.6.0, o Service Now atual vira a instância principal da lista, com os mesmos grupos e a mesma sessão. Desde a v1.6.0, o app também reabre sozinho depois de instalar a atualização.
+
 ---
 
 ## Atualização manual

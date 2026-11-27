@@ -79,6 +79,15 @@ Clique em **Tentar de novo** no painel ou no aviso do dashboard.
 **O login pede MFA toda vez.**
 Depende da política da empresa. Marcar "Manter conectado" na tela da Microsoft costuma reduzir os pedidos.
 
+**Tenho clientes com Service Now diferentes. Dá para usar os dois?**
+Sim, desde a v1.6.0. Em **Configurações → Service Now**, clique em **Adicionar Service Now**. Depois, no painel de cada instância, escolha os projetos que usam aquele Service Now e o grupo de cada um. Veja [Configuração](Configuracao#vários-service-now).
+
+**Onde escolho o grupo do Service Now de um projeto?**
+Desde a v1.6.0, em **Configurações → Service Now**, no painel da instância que o projeto usa, no quadro **Projetos do Azure DevOps**.
+
+**A lista de grupos diz "Entre neste Service Now para carregar os grupos".**
+A instância usa login corporativo e a sessão não está conectada. Clique em **Entrar** no passo 2 do painel; a lista carrega sozinha quando a sessão conectar.
+
 **Os gráficos do Service Now aparecem zerados ou vazios.**
 Atualize a página. Se continuar, em **Configurações → Service Now** clique em **Sair / trocar conta** e entre de novo. Persistindo, veja [Suporte](Suporte).
 

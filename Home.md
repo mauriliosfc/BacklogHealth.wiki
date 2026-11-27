@@ -19,12 +19,18 @@ Dashboard para monitoramento de saúde de backlogs no **Azure DevOps**, distribu
 
 ## Download rápido
 
-**Versão atual: v1.5.1**
+**Versão atual: v1.6.0**
 
 | | Link | Indicado para |
 |---|---|---|
-| **Instalador** | [Backlog Health Setup 1.5.1.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.5.1/Backlog.Health.Setup.1.5.1.exe) | Uso diário — cria atalho no Desktop |
-| **Portátil** | [Backlog Health 1.5.1.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.5.1/Backlog.Health.1.5.1.exe) | Sem instalar — execute direto |
+| **Instalador** | [Backlog Health Setup 1.6.0.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.6.0/Backlog.Health.Setup.1.6.0.exe) | Uso diário — cria atalho no Desktop |
+| **Portátil** | [Backlog Health 1.6.0.exe](https://github.com/mauriliosfc/BacklogHealth/releases/download/v1.6.0/Backlog.Health.1.6.0.exe) | Sem instalar — execute direto |
+
+**Novidades da v1.6.0:**
+- Vários Service Now: cada projeto usa o Service Now do seu cliente no Review Mensal, e o dashboard do Service Now mostra os grupos de todas as instâncias. Veja [Configuração](Configuracao#vários-service-now).
+- Incidentes P4 nos indicadores do Review Mensal (card, gráficos, SLA e MTTR).
+- Cards da visão SN do dashboard podem ser arrastados para reordenar.
+- Janela de carregamento ao abrir o app, abertura única (clicar de novo no atalho só traz a janela para frente) e reabertura automática depois de atualizar.
 
 **Novidades da v1.5.1:** configurações do Azure DevOps numa tela só, com organizações à esquerda e conexão e projetos da organização selecionada à direita.
 

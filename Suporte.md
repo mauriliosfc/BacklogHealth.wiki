@@ -81,10 +81,12 @@ Tudo fica em `%APPDATA%\backlog-health\` (cole no Explorer).
 
 Com várias organizações, o `config.json` guarda uma lista `organizations` (cada uma com o seu PAT) e cada projeto aponta para a sua com `orgId`. Configs anteriores à v1.5.0 são migradas automaticamente na abertura.
 
+Com vários Service Now (v1.6.0), o `config.json` guarda uma lista `snInstances`; a primeira é a principal e continua copiada em `servicenow`. Cada projeto aponta para a sua instância com `servicenow.instanceId` (sem o campo, usa a principal). Configs anteriores são migradas automaticamente na abertura.
+
 ---
 
 ## Para quem mantém o app
 
 - **Manutenção do login SSO:** `docs/sn-sso.md` (arquitetura, estados, log, `scripts/sn-sso-debug.js`).
 - **Atualizações do projeto original** (`mfa-servicenow-mcp`): `docs/sn-sso-upstream.md`, com `npm run check:sn-upstream`.
-- **Decisões de arquitetura:** `docs/decisions.md` (#177–#184 para o SSO).
+- **Decisões de arquitetura:** `docs/decisions.md` (#177–#184 para o SSO; #204–#212 para vários Service Now, P4 e arraste na visão SN).
